@@ -1,0 +1,8 @@
+// Authentication Domain Layer
+//
+// This directory contains:
+//   - entities/           → Pure Dart domain entities (no JSON, no DB logic)
+//   - repositories/       → Abstract repository interfaces
+//   - use_cases/          → Business logic encapsulated as single-responsibility classes
+//
+// Implementation pending future phase.

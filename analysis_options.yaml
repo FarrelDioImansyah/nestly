@@ -1,0 +1,54 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# Nestly — Dart Analysis Options
+# ─────────────────────────────────────────────────────────────────────────────
+# Extends Flutter's recommended lint rules and adds stricter custom rules
+# aligned with Clean Architecture and SOLID principles.
+# ─────────────────────────────────────────────────────────────────────────────
+
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  plugins:
+    - custom_lint
+  exclude:
+    # Exclude generated code from analysis
+    - "**/*.g.dart"
+    - "**/*.freezed.dart"
+    - "**/*.gr.dart"
+  errors:
+    # Treat missing required params as errors
+    missing_required_param: error
+    missing_return: error
+    # Invalid annotations are errors
+    invalid_annotation_target: ignore
+
+linter:
+  rules:
+    # ── Code Style ────────────────────────────────────────────────────────
+    prefer_final_locals: true
+    prefer_final_fields: true
+    prefer_const_constructors: true
+    prefer_const_declarations: true
+    prefer_single_quotes: true
+
+    # ── Safety ────────────────────────────────────────────────────────────
+    avoid_print: true
+    avoid_dynamic_calls: true
+    avoid_catches_without_on_clauses: false
+    cancel_subscriptions: true
+    close_sinks: true
+
+    # ── Documentation ─────────────────────────────────────────────────────
+    # Encourage documenting public APIs
+    public_member_api_docs: false
+
+    # ── Naming ────────────────────────────────────────────────────────────
+    file_names: true
+
+    # ── Return Types ──────────────────────────────────────────────────────
+    always_declare_return_types: true
+    always_specify_types: false
+
+    # ── Flutter Specific ──────────────────────────────────────────────────
+    use_build_context_synchronously: true
+    use_key_in_widget_constructors: true

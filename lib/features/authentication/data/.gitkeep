@@ -1,0 +1,8 @@
+// Authentication Data Layer
+//
+// This directory contains:
+//   - data_sources/       → Remote (Supabase) and local data sources
+//   - repositories/       → Concrete implementations of domain repository interfaces
+//   - models/             → Data Transfer Objects (DTOs) — JSON-serializable models
+//
+// Implementation pending future phase.
